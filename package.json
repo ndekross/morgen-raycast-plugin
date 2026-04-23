@@ -4,7 +4,7 @@
   "title": "Morgen",
   "description": "Create Morgen tasks from Raycast",
   "icon": "command-icon.png",
-  "author": "dekross",
+  "author": "ndekross",
   "license": "MIT",
   "platforms": ["macOS"],
   "categories": ["Productivity"],
